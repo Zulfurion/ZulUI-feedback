@@ -4,6 +4,7 @@ This is where you can report bugs and suggest ideas for **ZulUI**, a World of Wa
 
 - 🐞 **Found a bug?** [Open a bug report](../../issues/new?template=bug_report.yml)
 - 💡 **Have an idea?** [Suggest a feature](../../issues/new?template=feature_idea.yml)
+- 🌍 **Badly translated text?** [Send a translation fix](../../issues/new?template=translation_fix.yml)
 
 Before posting, please check the [existing issues](../../issues) — someone may have reported it already. A 👍 on an existing issue helps too.
 

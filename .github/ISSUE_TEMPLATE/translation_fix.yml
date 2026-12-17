@@ -1,0 +1,54 @@
+name: 🌍 Translation fix
+description: A text in ZulUI is badly translated in your language.
+title: "[Translation] "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make ZulUI read right in your language! You can list several texts in one report.
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - English
+        - French (Français)
+        - German (Deutsch)
+        - Spanish (Español)
+        - Italian (Italiano)
+        - Korean (한국어)
+        - Chinese, Simplified (简体中文)
+        - Chinese, Traditional (繁體中文)
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current text
+      description: The text exactly as ZulUI shows it now.
+    validations:
+      required: true
+  - type: textarea
+    id: fixed
+    attributes:
+      label: Correct text
+      description: What it should say instead. A short note on why helps if it's about context (e.g. "this is a button, not a title").
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where does it appear?
+      description: The screen, window or option where you saw it.
+      placeholder: e.g. /zul options > Info bar > "Gold" block tooltip
+  - type: input
+    id: zului-version
+    attributes:
+      label: ZulUI version
+      placeholder: e.g. 1.20.0
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshot
+      description: Optional, but very helpful to see the context.
